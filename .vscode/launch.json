@@ -1,0 +1,19 @@
+{
+   "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "main",
+            "request": "launch",
+            "mainClass": "inheritance",
+            "projectName": "InheritanceProject"
+     },
+     {
+            "type": "java",
+            "name": "main",
+            "request": "launch",
+            "mainClass": "Shapes6",
+            "projectName": "InheritanceProject"
+     }
+    ]
+}
