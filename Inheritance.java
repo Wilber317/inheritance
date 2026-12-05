@@ -26,7 +26,6 @@ public class Inheritance {
     width + " and " + height);
     }
 }
-
 class Triangle extends Inheritance {
 
     private String style;
@@ -68,7 +67,7 @@ class Triangle extends Inheritance {
     }
 }
 
-public class  ColorTriangle extends Triangle {
+class  ColorTriangle extends Triangle {
 
     private String color;
 
@@ -89,7 +88,9 @@ public class  ColorTriangle extends Triangle {
     }
 }
 
-public static void main(String args[]){
+class Shapes {
+
+public static void main ( String args[] ) {
 
 ColorTriangle t1 = new ColorTriangle("Blue", "right", 8.0, 12.0);
 ColorTriangle t2 = new ColorTriangle("Red", "isosceles", 2.0, 2.0);
@@ -112,4 +113,5 @@ t2.showColor();
 
 System.out.println("Area is " + t2.area());
 
-}
+    }
+}               
